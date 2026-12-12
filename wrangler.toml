@@ -1,0 +1,10 @@
+name = "pitchlab-ai"
+main = "worker.js"
+compatibility_date = "2026-12-12"
+
+[vars]
+# Replace this with the ORIGIN of your GitHub Pages site (no path).
+# Example: https://your-github-username.github.io
+ALLOWED_ORIGIN = "https://YOUR-GITHUB-USERNAME.github.io"
+# Optional: change this to another model available to your API project.
+OPENAI_MODEL = "gpt-6.2-sol"
